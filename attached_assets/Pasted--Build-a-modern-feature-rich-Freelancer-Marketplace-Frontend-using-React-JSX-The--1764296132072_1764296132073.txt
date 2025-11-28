@@ -1,0 +1,59 @@
+/**
+ * Build a modern, feature-rich Freelancer Marketplace Frontend using React (JSX).
+ *
+ * The platform should include the following major modules:
+ *
+ * 1. User Authentication & Profiles
+ *    - User sign-up/login with role selection (Client / Freelancer)
+ *    - Email/OTP authentication
+ *    - Profile setup with photo, bio, skills, experience, portfolio, hourly rate
+ *    - Dashboard overview for both clients and freelancers
+ *
+ * 2. Job Posting & Browsing
+ *    - Clients can post projects with title, description, budget, category, skills required, and deadline
+ *    - Freelancers can browse jobs with filters (category, budget range, experience, skills, newest)
+ *    - Job detail page with apply option
+ *
+ * 3. Proposal & Bidding System
+ *    - Freelancers can send proposals with custom bid amount and cover letter
+ *    - Clients can view, accept, or reject proposals
+ *    - Tracking proposal status (pending / accepted / rejected)
+ *
+ * 4. Real-Time Chat & Messaging
+ *    - One-to-one real-time chat between client and freelancer
+ *    - File sharing support
+ *    - Online/offline indicators and read receipts
+ *
+ * 5. Project Management Dashboard
+ *    - Track accepted projects
+ *    - Milestones, tasks, deadlines, and project updates
+ *    - Client approval for each milestone
+ *
+ * 6. Payment & Wallet Module (Frontend Simulated)
+ *    - Client funds deposit for project milestones
+ *    - Freelancer withdrawal request UI
+ *    - Transaction history and wallet balance display
+ *
+ * 7. Reviews & Ratings
+ *    - Clients rate freelancers after project completion
+ *    - Public reviews shown on freelancer profiles
+ *
+ * 8. Search & Filtering
+ *    - Search bar for freelancers and projects
+ *    - Filters: category, skill, ratings, hourly rates, budget, location
+ *
+ * 9. Admin Panel (Frontend Only)
+ *    - View all users (clients & freelancers)
+ *    - Manage job postings, disputes, reviews
+ *    - Platform analytics dashboard
+ *
+ * 10. UI/UX Expectations
+ *    - Fully responsive UI (mobile + desktop)
+ *    - Modern design using TailwindCSS or Material UI
+ *    - Smooth animations and transitions
+ *    - Error handling, loading states, empty states
+ *
+ * Final Output:
+ * A scalable React-based Freelancer Marketplace frontend with reusable components,
+ * clean routing, global state management, and professional UI.
+ */
